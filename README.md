@@ -1,5 +1,5 @@
 <p align="center">
-  <picture><source media="(prefers-color-scheme: light)" srcset="https://www.gitskins.com/api/section/hero?username=aldebaransy&theme=github-dark&mode=light" /><img src="https://www.gitskins.com/api/section/hero?username=aldebaransy&theme=github-dark" alt="Aldebaran profile hero" /></picture>
+  <a href="https://www.gitskins.com/github-profile-readme-generator?utm_source=github_readme&amp;utm_medium=readme&amp;utm_campaign=header_image&amp;utm_content=aldebaransy"><picture><source media="(prefers-color-scheme: light)" srcset="https://www.gitskins.com/api/section/hero?username=aldebaransy&theme=github-dark&mode=light" /><img src="https://www.gitskins.com/api/section/hero?username=aldebaransy&theme=github-dark" alt="Aldebaran profile hero" /></picture></a>
 </p>
 
 <p align="center">
@@ -27,3 +27,7 @@
 </p>
 
 [![GitHub](https://img.shields.io/badge/GitHub-100000?style=for-the-badge&logo=github&logoColor=white)](https://github.com/aldebaransy)
+
+---
+
+<p align="center">Profile README generated with <a href="https://www.gitskins.com/github-profile-readme-generator?utm_source=github_readme&amp;utm_medium=readme&amp;utm_campaign=footer&amp;utm_content=aldebaransy">GitSkins</a></p>
