@@ -1,6 +1,6 @@
 ![Aldebaran — Forensics. A fingerprint on the glass of an opened phone.](assets/aldebaran.png)
 
-I’m **Aldebaran**, a **forensic science student**. On the side, I explore digital forensics and build tools for things I enjoy, like reading manga in translation.
+I’m **Aldebaran**, a **forensic science student**. On the side, I explore digital forensics and build tools for things I enjoy, like reading manga/anime.
 
 [GitHub](https://github.com/Aldebaransy) &nbsp; / &nbsp; [Repositories](https://github.com/Aldebaransy?tab=repositories) &nbsp; / &nbsp; [Followers](https://github.com/Aldebaransy?tab=followers)
 
